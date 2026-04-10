@@ -1,6 +1,7 @@
 import Link from "next/link";
-import {BookCardProps} from "@/types";
+
 import Image from "next/image";
+import {BookCardProps} from "@/types";
 
 const BookCard = ({ title, author, coverURL, slug }: BookCardProps) => {
     return (

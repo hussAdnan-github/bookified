@@ -1,7 +1,7 @@
 'use client';
 
 import React, {useEffect, useState} from 'react';
-import {Input} from "@/components/ui/input";
+ 
 import {Search as SearchIcon} from "lucide-react";
 import {usePathname, useRouter, useSearchParams} from "next/navigation";
 
@@ -36,7 +36,7 @@ const Search = () => {
                     className="text-[var(--text-muted)]"
                 />
             </div>
-            <Input
+            <input
                 type="text"
                 placeholder="Search books by title or author"
                 className="library-search-input border-none shadow-none focus-visible:ring-0"

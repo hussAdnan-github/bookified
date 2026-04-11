@@ -7,7 +7,7 @@ import { sampleBooks } from '@/lib/constants';
 import BookCard from '@/components/BookCard';
 
 const Page = async ({ searchParams }: { searchParams: Promise<{ query?: string }> }) => {
-    const { query } = await searchParams;
+   
 
 
 
